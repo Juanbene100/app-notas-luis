@@ -95,7 +95,7 @@ function App() {
     <div className="app">
       <div className="container">
         <header className="app-header">
-          <h1>📝 App de Notas</h1>
+          <h1>App de Notas</h1>
           <p>Gestiona tus notas de manera simple y eficiente</p>
         </header>
 
