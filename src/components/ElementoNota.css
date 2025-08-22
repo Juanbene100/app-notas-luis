@@ -1,0 +1,99 @@
+.note-item {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+  position: relative;
+}
+
+.note-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.note-item.pinned {
+  border-left-color: #ffc107;
+  background: linear-gradient(135deg, #fff9c4 0%, #ffffff 100%);
+}
+
+.note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.note-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  flex: 1;
+  margin-right: 10px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.btn-icon:hover {
+  background-color: #f8f9fa;
+}
+
+.btn-pin:hover {
+  background-color: #fff3cd;
+}
+
+.btn-pinned {
+  color: #ffc107;
+}
+
+.btn-delete:hover {
+  background-color: #f8d7da;
+  color: #dc3545;
+}
+
+.note-content {
+  margin-bottom: 15px;
+}
+
+.note-content p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.note-tags {
+  margin-bottom: 15px;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.note-date {
+  font-style: italic;
+}
+
+.pinned-indicator {
+  color: #ffc107;
+  font-weight: 500;
+}
